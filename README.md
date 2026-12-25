@@ -17,7 +17,9 @@
 
 <p align="center">
   <a href="https://junyi13419.github.io/tianji55555/">🖥 在线演示</a> ·
-  <a href="https://tianji55555.cc.cd/">🏠 作者站点</a>
+  <a href="https://tianji55555.cc.cd/">🏠 作者站点</a> ·
+  <a href="#联系我--赞赏">💬 加微信</a> ·
+  <a href="#联系我--赞赏">☕ 赞赏支持</a>
 </p>
 
 ---
@@ -80,6 +82,8 @@ assets/
   ├─ cover.webp            README 顶部封面 1280×613（47KB）
   ├─ cover.png             封面原图备份
   ├─ social-preview.png    GitHub 社交预览图 1280×640
+  ├─ wechat.png            微信二维码
+  ├─ reward.jpg            赞赏码
   ├─ master.png            形象图
   ├─ html2canvas.min.js    报告导出 PNG 用
   └─ icon-*.png / favicon.ico
@@ -95,14 +99,33 @@ assets/
 
 本项目用于传统文化研究与前端技术演示。命理推演不具科学依据，所有断语仅供参考，不构成任何医疗、投资、法律或人生决策依据。
 
-## 作者
+## 联系我 · 赞赏
 
-**神机 SHENJI**
+<table>
+<tr>
+<td align="center" width="50%">
+  <img src="https://cdn.jsdelivr.net/gh/Junyi13419/tianji55555@main/assets/wechat.png" width="190" alt="微信二维码"><br>
+  <b>微信扫码加我</b><br>
+  <sub>排盘疑问 · 一对一解盘 · 源码交流</sub>
+</td>
+<td align="center" width="50%">
+  <img src="https://cdn.jsdelivr.net/gh/Junyi13419/tianji55555@main/assets/reward.jpg" width="190" alt="赞赏码"><br>
+  <b>赞赏支持</b><br>
+  <sub>觉得有用，请我喝杯茶</sub>
+</td>
+</tr>
+</table>
 
-- GitHub: [@Junyi13419](https://github.com/Junyi13419)
-- X: [@SHENJI134](https://x.com/SHENJI134)
-- YouTube: [@神机SHENJI](https://www.youtube.com/@SHENJI134)
-- Email: chengjunyi1220@gmail.com
+**神机 SHENJI**（玄机先生）
+
+- 🏠 站点：<https://tianji55555.cc.cd/>
+- 💬 微信：扫上面二维码添加
+- GitHub：[@Junyi13419](https://github.com/Junyi13419)
+- X：[@SHENJI134](https://x.com/SHENJI134)
+- YouTube：[@神机SHENJI](https://www.youtube.com/@SHENJI134)
+- Email：chengjunyi1220@gmail.com
+
+> 排盘、解盘、定制开发都可以直接找我。微信只用于沟通，不会给你发广告。
 
 ## License
 
