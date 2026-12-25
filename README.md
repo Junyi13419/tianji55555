@@ -4,7 +4,9 @@
 
 零后端、零数据库、零 API Key、零 AI 调用。打开 `index.html` 就能用，断网也能用。
 
-在线演示：<https://tianji55555.cc.cd/>
+在线演示：<https://junyi13419.github.io/tianji55555/>（GitHub Pages）
+
+作者站点：<https://tianji55555.cc.cd/>
 
 ---
 
