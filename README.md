@@ -1,12 +1,24 @@
-# 观天象 · 见自身
+<p align="center">
+  <img src="assets/cover.png" alt="观天象 · 见自身｜紫微斗数 + 六爻 单文件纯前端排盘站" width="100%">
+</p>
 
-**紫微斗数 + 六爻 的纯前端排盘站，一个 HTML 文件跑完整个应用。**
+<h1 align="center">观天象 · 见自身</h1>
 
-零后端、零数据库、零 API Key、零 AI 调用。打开 `index.html` 就能用，断网也能用。
+<p align="center"><b>紫微斗数 + 六爻 的纯前端排盘站，一个 HTML 文件跑完整个应用。</b></p>
 
-在线演示：<https://junyi13419.github.io/tianji55555/>（GitHub Pages）
+<p align="center">
+  <a href="https://junyi13419.github.io/tianji55555/"><img alt="在线演示" src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%BC%94%E7%A4%BA-GitHub%20Pages-c8a760?style=flat-square"></a>
+  <img alt="单文件" src="https://img.shields.io/badge/%E5%8D%95%E6%96%87%E4%BB%B6-index.html-c8a760?style=flat-square">
+  <img alt="零后端" src="https://img.shields.io/badge/%E9%9B%B6%E5%90%8E%E7%AB%AF-%E9%9B%B6%20API%20Key-c8a760?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-c8a760?style=flat-square">
+</p>
 
-作者站点：<https://tianji55555.cc.cd/>
+<p align="center">零后端、零数据库、零 API Key、零 AI 调用。打开 <code>index.html</code> 就能用，断网也能用。</p>
+
+<p align="center">
+  <a href="https://junyi13419.github.io/tianji55555/">🖥 在线演示</a> ·
+  <a href="https://tianji55555.cc.cd/">🏠 作者站点</a>
+</p>
 
 ---
 
@@ -65,6 +77,8 @@ python -m http.server 8080
 ```
 index.html                 整个应用（HTML + CSS + JS 一体）
 assets/
+  ├─ cover.png             README 顶部封面
+  ├─ social-preview.png    GitHub 社交预览图 1280×640
   ├─ master.png            形象图
   ├─ html2canvas.min.js    报告导出 PNG 用
   └─ icon-*.png / favicon.ico
