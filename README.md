@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Junyi13419/tianji55555@main/assets/cover.png" alt="观天象 · 见自身｜紫微斗数 + 六爻 单文件纯前端排盘站" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Junyi13419/tianji55555@main/assets/cover.webp" alt="观天象 · 见自身｜紫微斗数 + 六爻 单文件纯前端排盘站" width="100%">
 </p>
 
 <h1 align="center">观天象 · 见自身</h1>
@@ -77,7 +77,8 @@ python -m http.server 8080
 ```
 index.html                 整个应用（HTML + CSS + JS 一体）
 assets/
-  ├─ cover.png             README 顶部封面
+  ├─ cover.webp            README 顶部封面 1280×613（47KB）
+  ├─ cover.png             封面原图备份
   ├─ social-preview.png    GitHub 社交预览图 1280×640
   ├─ master.png            形象图
   ├─ html2canvas.min.js    报告导出 PNG 用
