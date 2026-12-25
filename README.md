@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="观天象 · 见自身｜紫微斗数 + 六爻 单文件纯前端排盘站" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/Junyi13419/tianji55555@main/assets/cover.png" alt="观天象 · 见自身｜紫微斗数 + 六爻 单文件纯前端排盘站" width="100%">
 </p>
 
 <h1 align="center">观天象 · 见自身</h1>
